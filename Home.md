@@ -5,3 +5,4 @@ I have a few questions about the assignment, to avoid risks of over-engineering.
 
 * if checking for updates, what happens if a user is no longer returned -- delete from device?
 
+* should the member list be sorted in any particular order?
