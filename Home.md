@@ -1,4 +1,4 @@
-I have a few questions about the assignment, to steer clear of any over-engineering.
+I have a few questions about the assignment, to avoid risks of over-engineering.
 
 * how often should we check for updates? right now querying API upon app start. updating user info with latest result if any changes.
   - could instead have a "Refresh members" button to manually query for updates
